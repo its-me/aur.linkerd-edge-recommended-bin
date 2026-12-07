@@ -4,7 +4,7 @@
 [![CI](https://github.com/its-me/aur.linkerd-edge-recommended-bin/actions/workflows/ci.yaml/badge.svg)](https://github.com/its-me/aur.linkerd-edge-recommended-bin/actions/workflows/ci.yaml)
 [![Update](https://github.com/its-me/aur.linkerd-edge-recommended-bin/actions/workflows/update.yaml/badge.svg)](https://github.com/its-me/aur.linkerd-edge-recommended-bin/actions/workflows/update.yaml)
 
-Automated [AUR package](https://aur.archlinux.org/packages/linkerd-edge-recommended-bin) for [linkerd-edge-recommended-bin](https://linkerd.io/): new upstream versions are picked up daily, built, and published by the [AUR Package Automation Workflow](https://github.com/its-me/aur-workflow).
+Automated [AUR package](https://aur.archlinux.org/packages/linkerd-edge-recommended-bin) for [linkerd-edge-recommended-bin](https://linkerd.io/): new upstream versions are picked up daily, built, and published by the [AUR package automation workflow](https://github.com/its-me/aur-workflow).
 
 > Ultralight, security-first service mesh for Kubernetes. Recommended edge release.
 
